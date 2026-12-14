@@ -1,0 +1,89 @@
+{
+	"metadata": {
+		"siteName": "Weather",
+		"title": "Weather — search a place and view the forecast",
+		"description": "Search for a city or region and view the current weather, the next 24 hours, and the next 7 days. Data from Open-Meteo. No account required.",
+		"placeTitle": "Weather in {name}",
+		"placeDescription": "Current weather, the next 24 hours, and a 7-day forecast for {name}, including temperature, precipitation, wind, and humidity."
+	},
+	"header": {
+		"brand": "Weather",
+		"tagline": "Places and forecast",
+		"searchPlaceholder": "Search for a city or region",
+		"switchToEn": "English",
+		"switchToZh": "中文",
+		"themeToDark": "Switch to dark",
+		"themeToLight": "Switch to light",
+		"home": "Back to home",
+		"skip": "Skip to content"
+	},
+	"home": {
+		"eyebrow": "Public weather data",
+		"title": "Search a place and check the weather",
+		"subtitle": "Current conditions, the next 24 hours, and the next 7 days. No geolocation and no saved cities.",
+		"emptyTitle": "Start with a place",
+		"emptyBody": "Type at least two characters, such as Taipei, Tokyo, or London.",
+		"featured": "Or open one of these cities"
+	},
+	"search": {
+		"loading": "Searching…",
+		"noResults": "No places match “{query}”",
+		"error": "Search failed. Check the connection and try again.",
+		"retry": "Retry",
+		"keepTyping": "Type one more character to search",
+		"results": "Search results"
+	},
+	"weather": {
+		"current": "Current weather",
+		"hourly": "Next 24 hours",
+		"daily": "Next 7 days",
+		"feelsLike": "Feels like",
+		"humidity": "Humidity",
+		"wind": "Wind",
+		"pressure": "Pressure",
+		"cloud": "Cloud cover",
+		"precipitation": "Precipitation",
+		"precipChance": "Chance of rain",
+		"loading": "Loading weather…",
+		"errorTitle": "Weather is unavailable",
+		"errorBody": "The weather service did not respond. Retry, or go back and search for another place.",
+		"retry": "Retry",
+		"updated": "Local observation {time}",
+		"today": "Today",
+		"back": "Back to search"
+	},
+	"conditions": {
+		"clear": "Clear",
+		"mainlyClear": "Mainly clear",
+		"partlyCloudy": "Partly cloudy",
+		"overcast": "Overcast",
+		"fog": "Fog",
+		"drizzle": "Drizzle",
+		"freezingDrizzle": "Freezing drizzle",
+		"rain": "Rain",
+		"freezingRain": "Freezing rain",
+		"snow": "Snow",
+		"snowGrains": "Snow grains",
+		"rainShowers": "Rain showers",
+		"snowShowers": "Snow showers",
+		"thunderstorm": "Thunderstorm",
+		"thunderstormHail": "Thunderstorm with hail"
+	},
+	"place": {
+		"notFoundTitle": "Place not found",
+		"notFoundBody": "This link does not match a place. Go back and search.",
+		"backHome": "Back to home",
+		"loadErrorTitle": "Could not load this place",
+		"loadErrorBody": "The place could not be confirmed. Try again."
+	},
+	"footer": {
+		"source": "Weather data by Open-Meteo",
+		"note": "Temperatures are in Celsius. Times are local to the place."
+	},
+	"cities": {
+		"taipei": "Taipei",
+		"tokyo": "Tokyo",
+		"london": "London",
+		"newYork": "New York"
+	}
+}

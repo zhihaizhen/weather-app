@@ -1,0 +1,89 @@
+{
+	"metadata": {
+		"siteName": "天气",
+		"title": "天气 — 搜索地点并查看预报",
+		"description": "搜索城市或地区，查看当前天气、未来 24 小时和未来 7 天预报。数据来自 Open-Meteo，无需注册。",
+		"placeTitle": "{name}的天气",
+		"placeDescription": "查看{name}的当前天气、未来 24 小时与未来 7 天预报，包括气温、降水、风力和湿度。"
+	},
+	"header": {
+		"brand": "天气",
+		"tagline": "地点与预报",
+		"searchPlaceholder": "搜索城市或地区",
+		"switchToEn": "English",
+		"switchToZh": "中文",
+		"themeToDark": "切换到深色",
+		"themeToLight": "切换到浅色",
+		"home": "回到首页",
+		"skip": "跳到主要内容"
+	},
+	"home": {
+		"eyebrow": "公开天气数据",
+		"title": "搜索一个地方，看看天气",
+		"subtitle": "查看当前天气、未来 24 小时和未来 7 天。不使用定位，也不保存城市。",
+		"emptyTitle": "从一个地点开始",
+		"emptyBody": "输入至少两个字符，例如台北、东京或伦敦。",
+		"featured": "也可以直接打开这些城市"
+	},
+	"search": {
+		"loading": "正在搜索…",
+		"noResults": "没有找到与「{query}」匹配的地点",
+		"error": "搜索失败，请检查网络后重试。",
+		"retry": "重试",
+		"keepTyping": "再输入一个字即可搜索",
+		"results": "搜索结果"
+	},
+	"weather": {
+		"current": "当前天气",
+		"hourly": "未来 24 小时",
+		"daily": "未来 7 天",
+		"feelsLike": "体感温度",
+		"humidity": "湿度",
+		"wind": "风速",
+		"pressure": "气压",
+		"cloud": "云量",
+		"precipitation": "降水量",
+		"precipChance": "降水概率",
+		"loading": "正在加载天气…",
+		"errorTitle": "暂时无法取得天气",
+		"errorBody": "天气服务没有响应。可以重试，或返回搜索其他地点。",
+		"retry": "重试",
+		"updated": "当地观测时间 {time}",
+		"today": "今天",
+		"back": "返回搜索"
+	},
+	"conditions": {
+		"clear": "晴",
+		"mainlyClear": "大部晴朗",
+		"partlyCloudy": "多云",
+		"overcast": "阴",
+		"fog": "雾",
+		"drizzle": "毛毛雨",
+		"freezingDrizzle": "冻毛毛雨",
+		"rain": "雨",
+		"freezingRain": "冻雨",
+		"snow": "雪",
+		"snowGrains": "雪粒",
+		"rainShowers": "阵雨",
+		"snowShowers": "阵雪",
+		"thunderstorm": "雷暴",
+		"thunderstormHail": "雷暴伴冰雹"
+	},
+	"place": {
+		"notFoundTitle": "找不到这个地点",
+		"notFoundBody": "这个链接没有对应的地点。请返回搜索。",
+		"backHome": "回到首页",
+		"loadErrorTitle": "地点信息加载失败",
+		"loadErrorBody": "暂时无法确认这个地点。请重试。"
+	},
+	"footer": {
+		"source": "天气数据由 Open-Meteo 提供",
+		"note": "温度为摄氏度，时间显示为该地点的当地时间。"
+	},
+	"cities": {
+		"taipei": "台北",
+		"tokyo": "东京",
+		"london": "伦敦",
+		"newYork": "纽约"
+	}
+}

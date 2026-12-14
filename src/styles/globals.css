@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	color-scheme: light;
+}
+
+.dark {
+	color-scheme: dark;
+}
+
+html,
+body {
+	overflow-x: hidden;
+}
+
+body {
+	min-height: 100dvh;
+}
+
+::selection {
+	background: #99f6e4;
+	color: #134e4a;
+}
